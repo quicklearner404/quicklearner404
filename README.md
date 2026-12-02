@@ -22,6 +22,10 @@ A resume parser and job matcher combining a DistilBERT NER model with rule-based
 
 A research assistant built on a tool-calling agent that searches arXiv, GitHub and the web. It checks that every cited link came from a tool result, and includes an offline benchmark that shows where its query routing fails. Built with FastAPI and React, with 67 tests.
 
+### Open source
+
+[Tuttle](https://github.com/tuttle-dev/tuttle), an open-source time and money management app for freelancers: added tooltips explaining the dashboard's KPI metrics ([#384](https://github.com/tuttle-dev/tuttle/pull/384), merged).
+
 ### Tools
 
 Python, PyTorch, Hugging Face Transformers, ONNX Runtime, spaCy, scikit-learn, XGBoost, SHAP, FastAPI, Streamlit, Docker, GitHub Actions, SQL, Java, TypeScript
